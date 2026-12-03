@@ -1,0 +1,2 @@
+<?php require 'includes/core.php';
+$_SESSION=[]; session_destroy(); header('Location: login.php');
